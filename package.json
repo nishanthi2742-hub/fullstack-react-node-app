@@ -1,0 +1,18 @@
+{
+  "name": "fullstack-react-node-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+
+    "start-backend": "cd backend && npm run dev",
+    "start-frontend": "cd frontend && npm run dev",
+
+    "start": "concurrently \"npm run start-backend\" \"npm run start-frontend\"",
+
+    "stop": "echo \"Press CTRL+C to stop all services\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
